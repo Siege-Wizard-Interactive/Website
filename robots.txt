@@ -1,0 +1,62 @@
+# NOTICE: No automated access, scraping, crawling, indexing for AI/LLM
+# training, or any form of data harvesting is permitted on this site.
+# This content is the property of Siege Wizard Interactive (DBA Business
+# Central LLC). Do not use it to train, fine-tune, or evaluate any model.
+# Unauthorized use is expressly forbidden.
+
+# Block AI / LLM training and scraping bots explicitly.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Amazonbot
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: ImagesiftBot
+Disallow: /
+
+User-agent: Omgilibot
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+# Everything else: allow normal search indexing of a one-page public site,
+# but no AI training (see notice above).
+User-agent: *
+Disallow:
